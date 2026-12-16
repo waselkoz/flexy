@@ -1,0 +1,39 @@
+{
+  "_note": "Catalogue d'exemple pour le prototype : remplacer par celui de l'agrégateur (offres et prix réels).",
+  "Mobilis": {
+    "prefix": "06",
+    "ar": "موبيليس",
+    "credit": "Arsseli",
+    "amounts": [100, 200, 500, 1000, 2000],
+    "offers": [
+      { "id": "mob-pass-1", "kind": "Internet", "name": "Pass 1 Go", "detail": "1 Go, valable 24 h", "price": 100 },
+      { "id": "mob-pass-6", "kind": "Internet", "name": "Pass 6 Go", "detail": "6 Go, valable 7 jours", "price": 500 },
+      { "id": "mob-mix-1000", "kind": "Mix", "name": "Mix 1000", "detail": "25 Go + appels illimités Mobilis, 30 jours", "price": 1000 },
+      { "id": "mob-mix-2000", "kind": "Mix", "name": "Mix 2000", "detail": "60 Go + appels illimités tous réseaux, 30 jours", "price": 2000 }
+    ]
+  },
+  "Djezzy": {
+    "prefix": "07",
+    "ar": "جيزي",
+    "credit": "Flexy",
+    "amounts": [100, 200, 500, 1000, 2000],
+    "offers": [
+      { "id": "djz-net-150", "kind": "Internet", "name": "Internet 150", "detail": "2 Go, valable 48 h", "price": 150 },
+      { "id": "djz-net-700", "kind": "Internet", "name": "Internet 700", "detail": "10 Go, valable 15 jours", "price": 700 },
+      { "id": "djz-mix-1300", "kind": "Mix", "name": "Forfait 1300", "detail": "35 Go + appels illimités Djezzy, 30 jours", "price": 1300 },
+      { "id": "djz-mix-2500", "kind": "Mix", "name": "Forfait 2500", "detail": "80 Go + appels illimités tous réseaux, 30 jours", "price": 2500 }
+    ]
+  },
+  "Ooredoo": {
+    "prefix": "05",
+    "ar": "أوريدو",
+    "credit": "Storm",
+    "amounts": [100, 200, 500, 1000, 2000],
+    "offers": [
+      { "id": "ood-pack-100", "kind": "Internet", "name": "Pack Net 100", "detail": "1,5 Go, valable 24 h", "price": 100 },
+      { "id": "ood-pack-600", "kind": "Internet", "name": "Pack Net 600", "detail": "8 Go, valable 10 jours", "price": 600 },
+      { "id": "ood-mix-1200", "kind": "Mix", "name": "Pack Mix 1200", "detail": "30 Go + appels illimités Ooredoo, 30 jours", "price": 1200 },
+      { "id": "ood-mix-2200", "kind": "Mix", "name": "Pack Mix 2200", "detail": "70 Go + appels illimités tous réseaux, 30 jours", "price": 2200 }
+    ]
+  }
+}
